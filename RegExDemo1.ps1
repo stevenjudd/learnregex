@@ -185,12 +185,16 @@ Get-sjCommandHistorySearch 'sls.*matches.*groups.*where' | more
 # 2. Use https://regex101.com/ to learn the systax and test your regex
 # 3. Use an LLM of your choice to help you build your regex
 
+# More info on Regular Expressions
+# https://www.amazon.com/Modern-Automation-PowerShell-Michael-Zanatta/dp/B0BSC55Y8N
+
 # Steven's Links
-# https://blog.stevenjudd.com
-# https://ShortcutYour.life
+# https://blog.stevenjudd.com -- Knowledge
+# https://ShortcutYour.life -- Content
+# https://www.youtube.com/watch?v=_oFBZKzrHMg&list=PLbbdOEFLNWAOmGYmdttVHNS0dDYW0F_lt -- YouTube playlist
 # https://store.stevenjudd.com -- Merch
-# https://gift.stevenjudd.com
-# https://value4value.info -- Time, Talent, and Treasure
+# https://gift.stevenjudd.com -- Time, Talent, and Treasure
+# https://value4value.info -- Philosophy
 
 # Contact Steven
 # X/Twitter: @stevenjudd
